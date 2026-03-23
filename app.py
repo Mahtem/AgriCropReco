@@ -7,7 +7,7 @@ import joblib
 # -------------------------------
 model = joblib.load("crop_recommender_model_constrained.pkl")
 
-st.title("🌾 AI Crop Recommendation System")
+st.title("AI Crop Recommendation System")
 st.write("Enter soil and environmental conditions:")
 
 # -------------------------------
